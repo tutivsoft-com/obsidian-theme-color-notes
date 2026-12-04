@@ -1,0 +1,7 @@
+{
+  "command": "python -B -m unittest -v",
+  "tests": 5,
+  "failures": 0,
+  "result": "OK",
+  "source_commit": "56a72b80638ed5449cb2ae18371be0ab63c3a2ce"
+}

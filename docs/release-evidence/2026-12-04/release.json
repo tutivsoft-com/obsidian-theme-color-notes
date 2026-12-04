@@ -2,13 +2,69 @@
   "name": "Color Notes",
   "version": "3.4.2",
   "repository": "tutivsoft-com/obsidian-theme-color-notes",
-  "checks": "python -B test_theme.py -v",
+  "checks": "python -B -m unittest -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "702830b4f2064b76f2896af333ec55fb7bb6d01d7b33513ca1e6aadfc8654471",
+    "manifest.json": "efef27550390528478985fb8c3d649bee8708918dc022f7f1a94215f3e0a094f",
     "theme.css": "b3cd272e40fe119f4cae12075a8b5ab16088e98db5c273f089024525611a27db"
   },
   "checked_at": "2026-12-04T17:26:36.542095+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "color-notes",
+    "sha": "56a72b80638ed5449cb2ae18371be0ab63c3a2ce",
+    "ref": "56a72b80638ed5449cb2ae18371be0ab63c3a2ce",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:36:14.470Z",
+    "findings": [
+      "CSS text-decoration partial-support warning for scanner baseline Obsidian 1.11.4. Current manifest minimum is 1.15.1; local source tests passed."
+    ]
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-color-notes/releases/tag/3.4.2",
+  "public_tag": "3.4.2",
+  "public_candidate_commit": "56a72b80638ed5449cb2ae18371be0ab63c3a2ce",
+  "github_published_at": "2026-12-04T17:39:33Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "efef27550390528478985fb8c3d649bee8708918dc022f7f1a94215f3e0a094f",
+    "theme.css": "b3cd272e40fe119f4cae12075a8b5ab16088e98db5c273f089024525611a27db"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:39:39.924034+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/color-notes",
+    "version": "3.4.2",
+    "observed_at": "2026-12-04T17:54:14.231Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:19.108Z"
+  },
+  "test_count": 5,
+  "check_correction": "The initial tests-folder discovery ran zero tests. The documented root suite was then run and all five tests passed. No source or asset changed.",
+  "final_audit": {
+    "kind": "theme",
+    "id": "color-notes",
+    "version": "3.4.2",
+    "sha": "56a72b80638ed5449cb2ae18371be0ab63c3a2ce",
+    "status": "Completed",
+    "currentVersion": "3.4.2",
+    "observedAt": "2026-12-04T17:47:55.810Z",
+    "findings": [
+      "CSS text-decoration partial support at the scanner baseline 1.11.4"
+    ]
+  },
+  "finding_dispositions": {
+    "CSS text-decoration partial support at the scanner baseline 1.11.4": "The scanner reports a 1.11.4 baseline. This theme requires 1.15.1, and its local stylesheet and palette checks passed. Keep this compatibility warning visible."
+  },
+  "community_url": "https://community.obsidian.md/account/themes/color-notes",
+  "community_publication_confirmed": true
 }
