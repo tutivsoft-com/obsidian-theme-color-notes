@@ -1,0 +1,14 @@
+{
+  "name": "Color Notes",
+  "version": "3.4.2",
+  "repository": "tutivsoft-com/obsidian-theme-color-notes",
+  "checks": "python -B test_theme.py -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "702830b4f2064b76f2896af333ec55fb7bb6d01d7b33513ca1e6aadfc8654471",
+    "theme.css": "b3cd272e40fe119f4cae12075a8b5ab16088e98db5c273f089024525611a27db"
+  },
+  "checked_at": "2026-12-04T17:26:36.542095+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
