@@ -7,8 +7,9 @@ import tinycss2
 
 
 ROOT = Path(__file__).resolve().parent
-CSS = (ROOT / "theme.css").read_text(encoding="utf-8")
-MANIFEST = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+SOURCE_ROOT = ROOT / "next-release"
+CSS = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
+MANIFEST = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
 
 
 def luminance(hex_color):
@@ -75,7 +76,8 @@ class ColorNotesTest(unittest.TestCase):
             ".markdown-source-view.mod-cm6 :is(.cm-link, .cm-url) .cm-underline,\n"
             ".markdown-source-view.mod-cm6 .cm-url:not(.cm-formatting)"
         )
-        self.assertEqual(self.rules[selector]["text-decoration-style"], "dotted")
+        self.assertEqual(self.rules[selector]["text-decoration"], "none")
+        self.assertEqual(self.rules[selector]["border-bottom"], "1px dotted currentColor")
 
     def test_heading_size_and_emphasis_work_in_both_modes(self):
         for mode in ("light", "dark"):

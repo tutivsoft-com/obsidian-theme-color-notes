@@ -1,0 +1,12 @@
+{
+  "id": "color-notes",
+  "name": "Color Notes",
+  "version": "3.4.3",
+  "published_version": "3.4.2",
+  "published": false,
+  "tests": 5,
+  "command": "python -B -m unittest -v",
+  "warning_patterns": 0,
+  "result": "Passed",
+  "checked_at": "2026-12-04T18:21:44.126753+00:00"
+}

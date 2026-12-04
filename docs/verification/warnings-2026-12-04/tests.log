@@ -1,0 +1,10 @@
+test_external_links_have_a_dotted_underline_in_reading_and_editing (test_theme.ColorNotesTest.test_external_links_have_a_dotted_underline_in_reading_and_editing) ... ok
+test_heading_size_and_emphasis_work_in_both_modes (test_theme.ColorNotesTest.test_heading_size_and_emphasis_work_in_both_modes) ... ok
+test_link_types_remain_distinct_and_readable (test_theme.ColorNotesTest.test_link_types_remain_distinct_and_readable) ... ok
+test_mobile_padding_preserves_space_inside_focus_outline (test_theme.ColorNotesTest.test_mobile_padding_preserves_space_inside_focus_outline) ... ok
+test_version_and_documented_preview_files (test_theme.ColorNotesTest.test_version_and_documented_preview_files) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.036s
+
+OK

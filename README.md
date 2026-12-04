@@ -21,3 +21,7 @@ Source version 3.4.2. The theme supports light and dark modes and requires Obsid
 With Python 3.9 or later and `tinycss2` installed, run `python -B -m unittest -v` from the repository root. The tests check stylesheet structure, link and text contrast in both modes, mobile editor padding, and version metadata.
 
 See the [Windows UI check](docs/ui-qa/2026-11-24/README.md) and the [original design plan](PLAN.md). [MIT license](LICENSE).
+
+## Next source version
+
+Source version 3.4.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.4.2. This next version is not published.
