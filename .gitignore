@@ -1,1 +1,4 @@
 .warning-smoke/
+
+# Generated files
+__pycache__/
