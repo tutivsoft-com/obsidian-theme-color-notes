@@ -1,4 +1,4 @@
-/* Color Notes 3.4.3. MIT. */
+/* Color Notes 3.4.4. MIT. */
 
 body.theme-light {
   --background-primary: #fffafc;
@@ -108,9 +108,15 @@ body {
 body { --bold-color: var(--color-purple); --italic-color: var(--color-orange); }
 .markdown-rendered .external-link,
 .markdown-source-view.mod-cm6 :is(.cm-link, .cm-url) .cm-underline,
-.markdown-source-view.mod-cm6 .cm-url:not(.cm-formatting) {
+.markdown-source-view.mod-cm6 .cm-url:not(.cm-formatting, :has(.cm-underline)) {
+  --link-external-decoration-hover: none;
   text-decoration: none;
   border-bottom: 1px dotted currentColor;
+}
+
+/* A nested label draws the marker. The parent must not underline it too. */
+.markdown-source-view.mod-cm6 .cm-url:has(.cm-underline) {
+  text-decoration: none;
 }
 
 .is-mobile .markdown-source-view.mod-cm6 .cm-contentContainer > .cm-content {

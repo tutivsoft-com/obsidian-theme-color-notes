@@ -74,8 +74,9 @@ class ColorNotesTest(unittest.TestCase):
         selector = (
             ".markdown-rendered .external-link,\n"
             ".markdown-source-view.mod-cm6 :is(.cm-link, .cm-url) .cm-underline,\n"
-            ".markdown-source-view.mod-cm6 .cm-url:not(.cm-formatting)"
+            ".markdown-source-view.mod-cm6 .cm-url:not(.cm-formatting, :has(.cm-underline))"
         )
+        self.assertEqual(self.rules[selector]["--link-external-decoration-hover"], "none")
         self.assertEqual(self.rules[selector]["text-decoration"], "none")
         self.assertEqual(self.rules[selector]["border-bottom"], "1px dotted currentColor")
 
