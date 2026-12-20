@@ -28,17 +28,22 @@ def contrast(text, background):
 
 class ColorNotesTest(unittest.TestCase):
     def setUp(self):
-        self.rules = {}
-        for rule in tinycss2.parse_stylesheet(CSS, skip_comments=True, skip_whitespace=True):
+        self.rules = self.parse_rules(CSS)
+
+    def parse_rules(self, css):
+        rules = {}
+        for rule in tinycss2.parse_stylesheet(css, skip_comments=True, skip_whitespace=True):
             self.assertEqual(rule.type, "qualified-rule", "Expected an offline style rule")
             declarations = tinycss2.parse_declaration_list(
                 rule.content, skip_comments=True, skip_whitespace=True
             )
             selector = tinycss2.serialize(rule.prelude).strip()
-            values = self.rules.setdefault(selector, {})
+            values = rules.setdefault(selector, {})
             for declaration in declarations:
                 self.assertEqual(declaration.type, "declaration", selector)
                 values[declaration.name] = tinycss2.serialize(declaration.value).strip()
+
+        return rules
 
     def palette(self, mode):
         return self.rules["body"] | self.rules[f"body.theme-{mode}"]
@@ -110,3 +115,15 @@ class ColorNotesTest(unittest.TestCase):
         for path in ("screenshot.png", "screenshot-light.png"):
             self.assertIn(f"]({path})", readme)
             self.assertTrue((ROOT / path).is_file())
+
+    def test_icons_contrast_with_note_and_sidebar_in_both_versions(self):
+        for folder in (ROOT, SOURCE_ROOT):
+            css = (folder / "theme.css").read_text(encoding="utf-8")
+            rules = self.parse_rules(css)
+            for mode in ("light", "dark"):
+                for surface in ("primary", "secondary"):
+                    with self.subTest(folder=folder.name, mode=mode, surface=surface):
+                        palette = rules[f"body.theme-{mode}"]
+                        icon = self.color(palette, "--icon-color")
+                        background = self.color(palette, f"--background-{surface}")
+                        self.assertGreaterEqual(contrast(icon, background), 3.0)
